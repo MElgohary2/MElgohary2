@@ -10,11 +10,11 @@ I'm a builder and tech enthusiast based in Egypt. I enjoy turning ideas into wor
 
 ### 🛠️ Tech & Tools
 
-- **Web & Frontend:** Next.js, React, TypeScript, HTML/CSS
+- **Languages I Work With:** Python, JavaScript, HTML, CSS, JSON *(plus TypeScript in projects)*
+- **Web & Frameworks:** Next.js, React
 - **Backend, Cloud & DNS:** Supabase, Firebase, Cloudflare (Pages, DNS & Email Routing)
-- **Scripting & Bots:** Python, Telegram Bot API
-- **Dev & Design:** Git, GitHub, VS Code, Figma
-- **AI & APIs:** Google AI Studio, LLM & automation workflows
+- **Bots & Dev Tools:** Telegram Bot API, Git, GitHub, VS Code
+- **AI & Workflows:** Google Antigravity, Google AI Studio, AI-assisted development
 
 ---
 
