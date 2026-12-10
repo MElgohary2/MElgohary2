@@ -1,16 +1,36 @@
-## Hi there 👋
+### Hey, I'm Mohamed Elgohary 👋
 
-<!--
-**MElgohary2/MElgohary2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a builder and tech enthusiast based in Egypt. I enjoy turning ideas into working web apps using AI-assisted workflows, automating tasks with bots, and learning networking and cybersecurity from the ground up.
 
-Here are some ideas to get you started:
+- 🔭 **Currently building:** [SlotDB](https://slotdb.com) — a multi-tenant SaaS web app for digital game stores to manage inventory and customer access.
+- 🌱 **Currently learning:** Networking fundamentals (TCP/IP, DNS, protocols) and getting started with Red Team & Blue Team cybersecurity.
+- ⚡ **Interests:** Hardware, electronics, systems, and workflow automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech & Tools
+
+![Next.js](https://shields.io)
+![React](https://shields.io)
+![TypeScript](https://shields.io)
+![Python](https://shields.io)
+![Supabase](https://shields.io)
+![Firebase](https://shields.io)
+![Cloudflare](https://shields.io)
+![Telegram](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
+![Figma](https://shields.io)
+
+---
+
+### 📊 GitHub Stats
+
+![Mohamed's GitHub stats](https://vercel.app)
+
+---
+
+### 📫 Connect
+
+[![Email](https://shields.io)](mailto:mohamedaelgohary1@gmail.com)
